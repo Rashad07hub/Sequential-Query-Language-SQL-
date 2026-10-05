@@ -600,14 +600,6 @@ GROUP BY  beneficiary_id
 HAVING COUNT(*)>1;
 
 
-
-
-
-
-
-
-
-
 -----TFQ-----
 /* Dropping tables */
 DROP TABLE IF EXISTS STUDENT_CLASSES CASCADE;
